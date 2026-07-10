@@ -1,0 +1,98 @@
+*{
+    margin:0;
+    padding:0;
+    font-family:Arial , sans-serif;
+}
+body{
+    background-image:url(wal.jpg) ;
+    display:flex;
+    align-items: center;       
+    justify-content: center; 
+    color:white;
+    font-size:16px;
+    min-height:100vh;
+    background-size:cover ;
+    background-repeat:no-repeat ;
+    background-position:center;
+}
+.gabriyal{
+    width:420px;
+    background:transparent;
+    color:white;
+    padding:48px 50px ;
+    border-radius:9px;
+}
+.gabriyal h1 {
+    font-size:36px;
+    text-align:center;
+}
+.got {
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0 16px 0;
+}
+
+.got label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+.got input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.link{
+    font-size:16px;
+    color:#84ff00;
+    margin-left: 11px;
+}
+
+
+.divis input{
+    background:#2e3d39;
+    font-size:16px;
+    border:none;
+    width: calc(100% - 24px);
+    color:white;
+    border:2px solid;
+    border-radius: 16px;
+    padding:10px 14px;
+    margin:12px;
+    outline: none;
+
+
+}
+.divis input::placeholder{
+    color:white;
+}
+
+.gabriyal .sumb {
+    width:calc(100% - 24px);
+    padding: 10px; 
+    cursor:pointer;
+    color:#333;
+    border-radius: 40px;
+    border: none;
+    background:white;
+    font-size: 18px;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgb(0,0,0,.1);
+    margin-left:28px;
+}
+.gabriyal .register{
+    font-size: 14.5px;
+    text-align: center;
+}
+.register{
+    padding:15px;
+}
+.register p a {
+    color: #84ff00;
+    font-weight: 400;
+    
+}

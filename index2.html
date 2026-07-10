@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>sign_up</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="">
+    </head>
+    <style>
+        *{
+            padding:0;
+            margin:0;
+            font-family:Arial,sans-serif;
+        }
+        
+        body{
+            background-image:url(wal.jpg);
+            background-repeat: no-repeat;
+            background-size:cover;
+            display:flex;
+            color:white;
+            justify-content:center;
+            align-items:center ;
+            font-size: 16px;
+            min-height: 100vh;
+            
+        }
+        h1{
+            position: absolute;
+            top: 25px;
+            font-size: 46px;
+        }
+     
+        form{
+            display:grid;
+            grid-template-columns: repeat(2,1fr);
+            gap: 24px;
+        }
+        .ism{
+            background-color:#2e3d39 ;
+            display:flex;
+            gap:6px;
+            padding: 11px 11px;
+            margin:4px;
+            width:100%;
+            border-radius:16px;
+            border:2px solid white;
+            outline:none;
+
+        }
+        input::placeholder{
+            color:white;
+        }
+      
+        .ism1{
+            display:flex;
+            gap:6px;
+            padding: 11px 11px;
+            margin:4px;
+            width:100%;
+            border-radius:16px;
+            border:2px solid white;
+            outline:none;
+            margin-left:50px ;
+            background:#2e3d39 ;
+            
+        }
+        .lo{
+            padding-left:50px;
+            
+        }
+        .user input {
+            color:white;
+        }
+        .lala{
+            display: block;
+        }
+        .dato{
+            padding:11px 17px;
+            background: #2e3d39;
+            color:white;
+            border:2px solid white;
+            outline: none;
+            border-radius:16px;
+            cursor: pointer;
+            margin:10px;
+        }
+        .MAL{
+            margin-left: 10px;
+            cursor: pointer;
+            font-size:16px;
+            
+        }
+        .FUM{
+            cursor: pointer;
+            font-size:16px;
+        }
+          .sum{
+            margin-top:30px;
+            padding: 12px 60px;
+            position: absolute;
+            left:330px;
+            width:40%;
+            border-radius:40px;
+            box-shadow: 0 0 10px rgb(0,0,0,.1);
+            outline: none;
+            border:none;
+            cursor: pointer;
+            font-weight: 600;
+            color:#333;
+            background:white;
+
+            
+        }
+        p{
+            position: absolute;
+            top: 445px;
+            left:350px;
+            font-size:16px;
+        }
+        a:hover{
+            color:rgb(86, 84, 84);
+        }
+        a{
+            color:#84ff00;
+        }
+   
+    </style>
+    <body>
+        <h1>sign up</h1>
+        <div class=" user">
+        <form action=" ">
+            
+            <div ><label>Name</label>
+                <input  class="ism" type="text" placeholder="Name" required >
+            </div>
+            <div >
+                <lable class="lo" >First name</lable>
+                <input class="ism1" type="text" placeholder="First name" required>
+            </div>
+            <div>
+                <label>E-mail</label>
+                <input class="ism" type="email" placeholder="email" required>
+            </div>
+            <div>
+                <label class="lo">Phone</label>
+                <input class="ism1" type="tel" placeholder="06********" required>
+            </div>
+            <div>
+                <label class="lala" >Date of birth</label>
+                <input class="dato" type="date">
+            </div>
+            <div>
+                <label class="lo"> Password</label>
+                <input class="ism1" type="password" required placeholder="Password">
+            </div>
+            <div>
+                <label>
+                 <input  type="radio" name="gender" value= "Male" class="FEM" > Male
+                 </label>
+                 <label>
+                 <input type="radio" name="gender" value="Female" class="MAL"> Female
+                 </label>
+            </div>
+            <div>
+                <button class="sum" type="submit">REGISTRATION</button>
+                 <p>Do you already have an account? Click here to <a href="index.html">log in</a></p>
+            </div>
+           
+         </form>
+        </div>
+    </body>
+</html>
